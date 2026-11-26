@@ -25,6 +25,8 @@ def multiply(x, y):
 
 # Function to divide two numbers
 def divide(x, y):
+    if y == 0:
+        return "Error: cannot divide by zero"
     return x / y
 
 # Main function to perform calculations
@@ -33,8 +35,8 @@ def calculator():
         choice = display_menu()
 
         if choice == "5":
-            print("Exiting...")
-            break
+         print("Goodbye!")
+         break
 
         num1 = float(input("Enter first number: "))
         num2 = float(input("Enter second number: "))
